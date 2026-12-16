@@ -1,0 +1,27 @@
+# Maven / Java build artifacts
+target/
+*.jar
+*.war
+*.ear
+*.class
+hs_err_pid*
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Generated PCAP output files
+output*.pcap
+filtered*.pcap
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python cache
+__pycache__/
+*.pyc
